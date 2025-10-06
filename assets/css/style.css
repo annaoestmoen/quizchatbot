@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #f0f0f0; padding: 20px; }
+#quiz-container { max-width: 600px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 10px; }
+button { display: block; margin: 10px 0; padding: 10px; width: 100%; font-size: 16px; cursor: pointer; }
+#feedback { margin-top: 10px; font-weight: bold; }
+#score { margin-bottom: 10px; }
